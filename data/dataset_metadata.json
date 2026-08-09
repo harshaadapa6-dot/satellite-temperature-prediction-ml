@@ -1,0 +1,8 @@
+{
+  "dataset_type": "synthetic",
+  "rows": 6000,
+  "purpose": "academic spacecraft thermal ML prototype",
+  "random_seed": 42,
+  "target": "component_temperature_c",
+  "warning": "Not real NASA flight engineering telemetry"
+}
